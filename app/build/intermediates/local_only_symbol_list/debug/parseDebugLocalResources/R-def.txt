@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+id action_form_to_todo
+id action_login_to_recover
+id action_login_to_register
+id action_login_to_todo
+id action_recover_to_login
+id action_register_to_login
+id action_todo_to_form
+id btnDelete
+id btnEdit
+id btnLogin
+id btnRegister
+id btnSave
+id btnSend
+id etDescription
+id etEmail
+id etPassword
+id formTaskFragment
+id loginFragment
+id nav_graph
+id progressBar
+id recoverAccountFragment
+id recyclerView
+id registerFragment
+id todoFragment
+id tvDescription
+id tvRecover
+layout activity_main
+layout fragment_form_task
+layout fragment_login
+layout fragment_recover_account
+layout fragment_register
+layout fragment_todo
+layout item_task
+navigation nav_graph

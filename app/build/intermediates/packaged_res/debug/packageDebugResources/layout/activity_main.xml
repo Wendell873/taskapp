@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+                                                                   
+           
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" android:tag="layout/activity_main_0" xmlns:android="http://schemas.android.com/apk/res/android">
+        <!-- Placeholder: replace with NavHostFragment if using Navigation -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="TaskApp - cole os fragments do Navigation aqui"
+            android:gravity="center"/>
+    </FrameLayout>
+         

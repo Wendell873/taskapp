@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.taskapp.ui.auth.LoginFragment"
+        android:label="Login" >
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_login_to_recover"
+            app:destination="@id/recoverAccountFragment" />
+        <action
+            android:id="@+id/action_login_to_todo"
+            app:destination="@id/todoFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.taskapp.ui.auth.RegisterFragment"
+        android:label="Registrar" >
+        <action
+            android:id="@+id/action_register_to_login"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recoverAccountFragment"
+        android:name="com.example.taskapp.ui.auth.RecoverAccountFragment"
+        android:label="Recuperar Senha" >
+        <action
+            android:id="@+id/action_recover_to_login"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/todoFragment"
+        android:name="com.example.taskapp.ui.todo.TodoFragment"
+        android:label="Tarefas" >
+        <action
+            android:id="@+id/action_todo_to_form"
+            app:destination="@id/formTaskFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/formTaskFragment"
+        android:name="com.example.taskapp.ui.task.FormTaskFragment"
+        android:label="Nova Tarefa" >
+        <action
+            android:id="@+id/action_form_to_todo"
+            app:destination="@id/todoFragment" />
+    </fragment>
+
+</navigation>

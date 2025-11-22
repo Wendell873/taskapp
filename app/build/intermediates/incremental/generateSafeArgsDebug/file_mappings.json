@@ -1,0 +1,1 @@
+[{"navFile":"src\\main\\res\\navigation\\nav_graph.xml","javaFiles":["com.example.taskapp.ui.auth.LoginFragmentDirections","com.example.taskapp.ui.auth.RegisterFragmentDirections","com.example.taskapp.ui.auth.RecoverAccountFragmentDirections","com.example.taskapp.ui.todo.TodoFragmentDirections","com.example.taskapp.ui.task.FormTaskFragmentDirections"]}]
